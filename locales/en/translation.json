@@ -1,0 +1,939 @@
+{
+  "button": {
+    "donate": "Donate Now",
+    "becomeVolunteer": "Become a Volunteer",
+    "introVideo": "Intro Video",
+    "joinUs": "Join Us",
+    "joinNow": "Join Now",
+    "becomePartner": "Become Partner"
+  },
+  "meta": {
+    "title": "Fihum Kheer"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "projects": "Projects",
+    "gallery": "Gallery",
+    "events": "Events"
+  },
+  "hero": {
+    "title": "They need your help",
+    "subtitle": "Together, we can <br>do great things."
+  },
+  "aboutHome": {
+    "title": "ABOUT US",
+    "heading": "Who We Are",
+    "description": "Started in 2012 by four young people whose first and foremost priority was to help the less fortunate, and they named their <br>charitable activities after their objectives (FihumKhair)",
+    "vissionTitle": "Quick Vission",
+    "vissionDescription": "To take the lead in sustainable charity work and community development in Sudan",
+    "messageTitle": "Our Message",
+    "messageDescription": "An organisation that supports and promotes programmes and projects for rural development, health, education, and other aspects of sustainable development on the basis of<br> gathering data through the Statistical Office about the needs of the organization's philanthropic aim",
+    "more": "ABOUT MORE"
+  },
+  "recentProjects": {
+    "title": "Recent Projects",
+    "name": "Medical Assistance Project",
+    "location": "Sudan - Egypt",
+    "sliderImage": "assets/images/project/medical-aid/img2.jpg",
+    "goal": "$40.000",
+    "raised": "$25.000",
+    "progress": "50%",
+    "urgentNeeds": [
+      "donor"
+    ]
+  },
+  "urgentNeedTypes": {
+    "volunteer": "VOLUNTEER",
+    "donor": "DONATE",
+    "partner": "PARTNER"
+  },
+  "projects": {
+    "title": "Our Projects",
+    "urgentNeedLabel": "URGENT NEED",
+    "goal": "Goal :",
+    "raised": "Raised :",
+    "donateFor": "Donate For :",
+    "description": "Developing .. Renewable ..  Sustainable Projects",
+    "projectDomain": "Project Domain",
+    "projectsList": [
+      {
+        "id": "pro1",
+        "sliderImage": "assets/images/cause/single-edu4.jpg",
+        "type": "Education",
+        "urgentNeeds": [],
+        "domain": "Hayat Initiative",
+        "domainLogo": "assets/images/logo/hayat.png",
+        "domainUrl": "domain.php?id=hyat",
+        "name": "Education Hub Programs",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 62,
+        "mediaFilePath": "assets/images/project/education-hub",
+        "description": "Emaar Maintenance and rehabilitation works for schools and educational centers.Training, academic developmentand parent-training programs.<br>Emaar Excellence Award Community awareness related to cultural and social aspects. Projects for financing education and knowledge innovation activities.",
+        "images": [
+          "assets/images/cause/single-edu.jpg",
+          "assets/images/cause/single-edu3.jpg"
+        ],
+        "extraImages": [
+          "assets/images/cause/kiswa3.jpg",
+          "ssets/images/cause/kiswa2.jpg"
+        ]
+      },
+      {
+        "id": "pro2",
+        "type": "Health",
+        "name": "Balsm Etaam",
+        "urgentNeeds": [
+          "partner",
+          "volunteer"
+        ],
+        "sliderImage": "assets/images/cause/blsm1.png",
+        "description": "We work to provide a meal for medical staff and patient companions in hospitals. Medical Training and Development.<br> It is a program specialized in providing workshops and medical professional courses for medical staff in hospitals, universities and primary health institutes.",
+        "domainLogo": "assets/images/logo/blsm.png",
+        "domain": "Balsam Project",
+        "domainUrl": "domain.php?id=balsm",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/balsam-etaam",
+        "images": [
+          "assets/images/cause/single-blsm1.jpg",
+          "assets/images/cause/single-blsm5.jpg"
+        ],
+        "extraImages": [
+          "assets/images/cause/kiswa3.jpg",
+          "ssets/images/cause/kiswa2.jpg"
+        ]
+      },
+      {
+        "id": "pro3",
+        "type": "Health",
+        "name": "Balsam Namaa",
+        "urgentNeeds": [
+          "volunteer"
+        ],
+        "sliderImage": "assets/images/cause/logo.jpg",
+        "description": "We are working on rehabilitating facilities for hospitals such as laboratories, medical devices, patient rooms and operations",
+        "domainLogo": "assets/images/logo/blsm.png",
+        "domain": "Balsam Project",
+        "domainUrl": "domain.php?id=balsm",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/haya-health",
+        "images": [
+          "assets/images/cause/single-blsm3.jpg",
+          "assets/images/cause/single-blsm3.jpg"
+        ],
+        "extraImages": [
+          "assets/images/cause/kiswa3.jpg",
+          "ssets/images/cause/kiswa2.jpg"
+        ]
+      },
+      {
+        "id": "pro4",
+        "type": "Health",
+        "name": "Hayat Health",
+        "urgentNeeds": [
+          "donor",
+          "partner",
+          "volunteer"
+        ],
+        "sliderImage": "assets/images/cause/haya.png",
+        "description": "It contains a clinic of specialists and generals, in addition to health awareness and guidance.",
+        "domainLogo": "assets/images/logo/hayat.png",
+        "domainUrl": "domain.php?id=hyat",
+        "domain": "Hayat Initiative Project",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/haya-health",
+        "images": [
+          "assets/images/cause/hayat-health1.jpg",
+          "assets/images/cause/hayat-health4.jpg"
+        ],
+        "extraImages": [
+          "assets/images/cause/hayat-health1.jpg",
+          "assets/images/cause/hayat-health4.jpg"
+        ]
+      },
+      {
+        "id": "pro5",
+        "type": "Seasonal",
+        "name": "Ramadan Bags",
+        "sliderImage": "assets/images/cause/ramadan.jpg",
+        "description": "It is a project that aims to provide the needs of fasting families, including orphans, widows, the poor and the needy.",
+        "domain": "Seasonal Projectss",
+        "domainUrl": "domain.php?id=sesonal",
+        "domainLogo": "",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/education-hub",
+        "images": [
+          "assets/images/cause/ramadan6.jpg",
+          "assets/images/cause/ramadan3.jpg"
+        ],
+        "extraImages": [
+          "assets/images/cause/kiswa3.jpg",
+          "ssets/images/cause/kiswa2.jpg"
+        ]
+      },
+      {
+        "id": "pro6",
+        "type": "Seasonal",
+        "name": "Kiswa",
+        "urgentNeeds": [
+          "donor"
+        ],
+        "sliderImage": "assets/images/cause/kiswa2.jpg",
+        "description": "Eid clothing is a seasonal project in Eid al-Fitr and Eid al-Adha in which clothes and toys are givien to poor and families in need.",
+        "domain": "Seasonal Projectss",
+        "domainUrl": "domain.php?id=sesonal",
+        "domainLogo": "",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/education-hub",
+        "images": [
+          "assets/images/cause/kiswa3.jpg",
+          "ssets/images/cause/kiswa2.jpg"
+        ],
+        "extraImages": [
+          "assets/images/cause/kiswa3.jpg",
+          "assets/images/cause/kiswa2.jpg"
+        ]
+      },
+      {
+        "id": "pro7",
+        "type": "Seasonal",
+        "name": "Eid al-Adha (AUDHEYA)",
+        "urgentNeeds": [
+          "volunteer",
+          "donor"
+        ],
+        "sliderImage": "assets/images/cause/logo.jpg",
+        "description": " It is a project that works on distributing sacrificial meat and related zakat and distributing it to needy and poor families.",
+        "domain": "Seasonal Projectss",
+        "domainUrl": "domain.php?id=sesonal",
+        "domainLogo": "",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/education-hub",
+        "images": [
+          "assets/images/cause/single-edu1.jpg",
+          "assets/images/cause/single-edu2.jp"
+        ],
+        "extraImages": [
+          "assets/images/cause/single-edu1.jpg",
+          "assets/images/cause/single-edu2.jpg"
+        ]
+      },
+      {
+        "id": "pro8",
+        "type": "Education",
+        "sliderImage": "assets/images/cause/hirak.jpg",
+        "name": "Hirak Intellectual Forum",
+        "urgentNeeds": [
+          "partner"
+        ],
+        "description": "It is an intellectual forum that discusses social issues and seeks to find solutions to them by discussing issues with experts and specialists through scientific research and investigation.",
+        "domain": "Hirak Intellectual Forum",
+        "domainUrl": "domain.php?id=hirak",
+        "domainLogo": "assets/images/logo/herak.png",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/hirak",
+        "images": [
+          "assets/images/cause/hirak.jpg"
+        ],
+        "extraImages": [],
+        "activites": {
+          "heading": "Project Activities:",
+          "list": [
+            "Training week.",
+            "Specialized courses",
+            "Training programs for universities students."
+          ]
+        }
+      },
+      {
+        "id": "pro9",
+        "type": "Entrepreneurship",
+        "sliderImage": "assets/images/cause/family.jpg",
+        "name": "Projects for Families",
+        "urgentNeeds": [
+          "volunteer"
+        ],
+        "description": "These programs work on community awareness activities related to the family and children to reduce negative social phenomena in Sudanese society and fight the issues of family disintegration and divorce, and the formation of the Sudanese family.",
+        "domain": "Entrepreneurship Projects for Families",
+        "domainLogo": "",
+        "domainUrl": "project.php?id=pro9",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/family",
+        "images": [
+          "assets/images/cause/single-edu1.jpg",
+          "assets/images/cause/single-edu2.jpg"
+        ],
+        "extraImages": [],
+        "activites": {
+          "heading": "Project Activities:",
+          "list": [
+            "Open programs in universities, institutes and secondary schools",
+            "Training courses and specialized workshops for mothers in neighborhoods.",
+            "Lectures and open courses in mosques and public places",
+            "Competitions and public awards for leading mothers in Sudanese society"
+          ]
+        }
+      },
+      {
+        "id": "pro10",
+        "type": "Alternative",
+        "sliderImage": "assets/images/cause/cause-image4.jpg",
+        "name": "Alternative Energy Programs",
+        "urgentNeeds": [
+          "donor",
+          "partner"
+        ],
+        "description": "The world is currently moving towards alternative and renewable energy, through which international organizations and others interested in the environment seek to replace the use of clean energy instead of those that result in disasters and waste that are difficult over time to remedy their negative effects, and thus we seek to go to alternative energy in villages and cities and preserve the environment, which is the focus and goal of the United Nations to preserve the planet.",
+        "domain": "Alternative Energy Programs",
+        "domainUrl": "project.php?id=pro10",
+        "domainLogo": "",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "",
+        "images": [
+          "assets/images/cause/single-edu1.jpg",
+          "assets/images/cause/single-edu2.jpg"
+        ],
+        "extraImages": [],
+        "activites": {
+          "heading": "Project Activities:",
+          "list": [
+            "Keeping our environment clean",
+            "Aim to obtain green eneregy in villages and cities"
+          ]
+        }
+      },
+      {
+        "id": "pro11",
+        "type": "Food",
+        "sliderImage": "assets/images/cause/savig-food.jpg",
+        "name": "Saving Food Project",
+        "urgentNeeds": [
+          "volunteer",
+          "partner"
+        ],
+        "description": "Its awareness campaigns launched by FihmKheer Charity Organization on various occasions, we aim to remind of the importance of spreading the culture of preserving grace in our Sudanese society, overcoming the manifestations of extravagance, throwing away surplus food and redistributing it to the beneficiaries, and delivering the message of the concept of preserving grace that the organization seeks to promote.",
+        "domain": "Saving Food Project",
+        "domainUrl": "domain.php?id=saving",
+        "domainLogo": "assets/images/logo/saving.png",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/saving-food",
+        "images": [
+          "assets/images/cause/single-blsm1.jpg",
+          "assets/images/cause/single-blsm5.jpg"
+        ],
+        "extraImages": [],
+        "activites": {
+          "heading": "Project Activities:",
+          "list": [
+            "Keeping our environment clean",
+            "Aim to remind of the importance of spreading the culture of preserving grace"
+          ]
+        }
+      },
+      {
+        "id": "pro12",
+        "type": "Health",
+        "sliderImage": "assets/images/cause/logo.jpg",
+        "name": "Blsm Drug Bank",
+        "urgentNeeds": [
+          "donor"
+        ],
+        "description": "Works to provide medicines and the needs of patients and emergency patients in hospitals.",
+        "domain": "Balsam Project",
+        "domainUrl": "domain.php?id=balsm",
+        "domainLogo": "assets/images/logo/blsm.png",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/education-hub",
+        "images": [
+          "assets/images/cause/single-blsm1.jpg",
+          "assets/images/cause/single-blsm5.jpg"
+        ],
+        "extraImages": [
+          "assets/images/cause/single-blsm1.jpg",
+          "assets/images/cause/single-blsm5.jpg"
+        ]
+      },
+      {
+        "id": "pro13",
+        "type": "Health",
+        "sliderImage": "assets/images/cause/logo.jpg",
+        "name": "Sudan’s Rapid Response Team",
+        "urgentNeeds": [
+          "partner",
+          "volunteer",
+          "donor"
+        ],
+        "description": "A team that works to respond quickly to emergency cases, and provide the necessary care in the right place with the appropriate means.",
+        "domain": "Balsam Project",
+        "domainLogo": "assets/images/logo/blsm.png",
+        "domainUrl": "domain.php?id=balsm",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/education-hub",
+        "images": [
+          "assets/images/cause/single-blsm1.jpg",
+          "assets/images/cause/single-blsm5.jpg"
+        ],
+        "extraImages": [
+          "assets/images/cause/single-blsm1.jpg",
+          "assets/images/cause/single-blsm5.jpg"
+        ]
+      },
+      {
+        "id": "pro14",
+        "type": "Health",
+        "sliderImage": "assets/images/project/medical-aid/img2.jpg",
+        "name": "Medical Assistance Project",
+        "urgentNeeds": [
+          "volunteer"
+        ],
+        "description": "The Fihumkheer Charity Organization previously worked on health-related projects to provide medical assistance services to vulnerable groups within Khartoum State. This included community health days inside and outside the state. With the worsening health conditions in Sudan due to war, the need for medical intervention became urgent. Egypt has become a primary destination for Sudanese seeking medical treatment, prompting the organization to launch the Medical Assistance Project to provide comprehensive medical services and support patients during their treatment journeys.</p><h5>Objectives of the Medical Assistance Program:</h5><p class=\"mb-10 mt-10\"> <strong>Medical Clinics:</strong> Includes doctor consultations, laboratory tests, diagnoses, and provision of medications.</p><p class=\"mb-10 mt-10\"><strong>Medical Treatments and Surgeries:</strong>Contributions towards medication doses and surgical procedures both inside Sudan and in Egypt.</p><h5>Project Management:</h5><p class=\"mb-10 mt-10\">The project is overseen by the Fihumkheer Charity Organization's offices in Omdurman, Sudan (main office), and Cairo, Egypt.</p><h5 class=\"mb-10 mt-10\"> The project team includes:</h5><ol><li>- Work Team</li><li>- Financial Management </li><li>- Volunteer and Project Coordination Management</li></ol><h4 class=\"mb-10 mt-10\">Workflow of the Medical Assistance Project:</h4><p>The program offers medical services through the Medical Assistance Office by registering beneficiaries. This process involves completing a Medical Assistance Form to determine the type of service required and the organization’s financial contribution.</p><h5 class=\"mb-10 mt-10\">Steps for Providing Services:</h5><ol><li>1. Meeting with the medical assistance officer.</li><li>2. Assessing the beneficiary’s needs.</li><li>3. Determining the financial cap for the requested service.</li><li>4. Completing the Medical Assistance Form.</li><li>5. Categorizing beneficiaries into groups based on their cases.</li></ol><h4 class=\"mb-10 mt-10\">Regulations for Providing Medical Assistance:</h4><p><strong>Services are provided based on the beneficiary's needs, such as:</strong></p><ol><li>Doctor consultations, laboratory tests, diagnoses</li><li>Medications and medical treatments.</li><li>Surgical procedures and palliative care.</li></ol><h5>Contribution Caps:</h5><h6 class=\"mb-10 mt-10\">Inside Sudan (Main Office):</h6><ol><li><strong>Surgeries and Palliative Care:</strong> Contributions range from 30%-35%. In critical cases, the cap may rise to 50%.</li><li><strong>Doctor Consultations and Laboratory Tests:</strong> Contributions range from 40%-50%.</li><li><strong>Medications:</strong> Contributions range from 25%-75%.</li><li><strong>Physical Therapy and Rehabilitation:</strong>Contributions are set at 35%.</li></ol><h6 class=\"mb-10 mt-10\">Outside Sudan (Egypt Office):</h6><ol><li><strong>Travel Tickets: </strong>Contributions are 50% for land travel and 25% for air travel.</li><li><strong>Surgical Procedures and Chemotherapy: </strong> Contributions are 20%.</li><li><strong>Doctor Consultations and Laboratory Tests:</strong>  Contributions are 30%.</li><li><strong>Physical Therapy and Rehabilitation: </strong> Contributions are 30%.</li></ol><h5>Categories of Support:</h5><p><strong>Beneficiaries are divided into three main categories:</strong></p><ol><li><strong>Category 1:</strong>Basic services for low-income individuals (costs not exceeding SDG 80,000). Contributions are 40% or more.</li><li><strong>Category 2:</strong>Advanced services with higher costs (exceeding SDG 200,000). Contributions range from 25%-35%.</li><li><strong>Category 3:</strong>Services in Egypt, with contributions determined based on case evaluation and service type (e.g., medical consultations, surgeries, etc.), generally not exceeding 35%.</li></ol><h5 class=\"mb-10 mt-10\">Financial Regulations:</h5><p>Beneficiaries do not receive financial contributions in cash. Instead, the financial management directly transfers payments to service providers, whether inside or outside Sudan.</p><h5 class=\"mb-10 mt-10\">Project Duration:</h5><p>The project operates for one year, with possible renewal.</p><h5 class=\"mb-10 mt-10\">Methods of Support and Donations:</h5><p>Direct support includes medical supplies and medications at the organization's offices in Cairo, Port Sudan, and Omdurman. Financial contributions can be made to the organization's account (2261058) at the Bank of Khartoum, Al-Sajana Branch.</p><h5 class=\"mb-10 mt-10\">Communication Channels:</h5><p>Direct communication with the organization is facilitated via designated contact numbers and emails:</p><ol><li><strong>Phone Numbers:</strong>+249928087769, +249100639158, +249903907711</li><li><strong>Email:</strong>fihumkheercharitable@gmail.com</li></ol>",
+        "domain": "Balsam Project",
+        "domainUrl": "domain.php?id=balsm",
+        "domainLogo": "assets/images/logo/blsm.png",
+        "goal": "$40.000",
+        "raised": "$25.000",
+        "progress": 80,
+        "mediaFilePath": "assets/images/project/education-hub",
+        "images": [
+          "assets/images/project/medical-aid/img2.jpg",
+          "assets/images/project/medical-aid/img2.jpg"
+        ],
+        "extraImages": []
+      }
+    ]
+  },
+  "voulnteers": {
+    "title": "Join as Volunteer or Partner",
+    "description": "Join us now and be part of our team"
+  },
+  "events": {
+    "title": "Our Events",
+    "description": "Stay Updated With Our Latest Events And Activities",
+    "eventsList": [
+      {
+        "name": "Packing the Ramadan food basket",
+        "date": "16-4-2020",
+        "time": "07:00 AM TO 02:00 PM",
+        "location": "Al-Muqran Sports Club - Al-Jumhuriya Street",
+        "description": "Al Feihim Khair invites you to participate in the last day of packing the Ramadan food basket.So come and contribute, for the best provision is righteousness.The donation door is still open.For contact: 0126868557, 0960325709."
+      },
+      {
+        "name": "Baslam ",
+        "date": "16 Nov 2019",
+        "time": "02:00 PM TO 05:00 PM",
+        "location": "Bahri Teaching Hospital",
+        "description": "The gathering will be for the soul of our brother Mohammed Al-Sadiq.Please come in large numbers so we can all pray for him."
+      },
+      {
+        "name": "Workshop: Basics of Entrepreneurship",
+        "date": "219 Apr 2018",
+        "time": "03:00 PM to 07:00 PM",
+        "location": "Life Makers Organization - Arab Market",
+        "description": "As part of the preparation program for the Ramadan food basket, we present a training workshop on the Basics of Entrepreneurship, conducted by Master Coach Eng. Ayman Saifeldin.Location: Life Makers Organization - Arab Market, west of the former U.S. Embassy, Awlad Adlan Building, 3rd floor.Nominal fee: 50 EGP to support the Ramadan basket.For inquiries: 0127052612"
+      },
+      {
+        "name": "Launch of the Ramadan Food Basket",
+        "date": "5 Mar 2020",
+        "time": "All Day",
+        "location": "Al-Neelain University - Faculty of Medicine",
+        "description": "Be Among the attendees of the Launch of the Ramadan Food Basket Campaign 1441 AH, which will be launched on Thursday, March 5, 2020, at Al-Neelain University - Faculty of Medicine, starting from 9:00 AM.Your presence and support are highly appreciated."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "#With_Love_We_Unite",
+    "domains": {
+      "title": "Our Domains",
+      "list": [
+        "Hayat Initiative",
+        "Balsam",
+        "Herak Forum",
+        "Emmar",
+        "Saving Food"
+      ]
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "list": [
+        "About Us",
+        "Our Projects",
+        "Upcoming Event",
+        "Gallery",
+        "Volunteers",
+        "Contact Us"
+      ]
+    },
+    "contact": {
+      "title": "Contact Info",
+      "phone": "+249 99 530 2206",
+      "email": "fkhch.media@gmail.com",
+      "location": "Khartoum, Sudan"
+    },
+    "social": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "Twitter",
+      "linkedin": "LinkedIn",
+      "tiktok": "TikTok",
+      "youtube": "YouTube"
+    },
+    "copyright": {
+      "text": "All Copyright &copy; 2024 by <a href=\"#0\" class=\"text-white primary-hover\">Fihumkheer</a>",
+      "brand": "Fihumkheer"
+    }
+  },
+  "payment": {
+    "customDonate": "Another Amount",
+    "title": "select your donation method",
+    "buttons": {
+      "accountTransfer": "Account Transfer",
+      "balanceTransfer": "Balance Transfer",
+      "offlineDonation": "Offline Donation"
+    },
+    "bankTable": {
+      "headers": {
+        "bankName": "Bank Name",
+        "branch": "Branch",
+        "account": "Account",
+        "iban": "IBAN"
+      },
+      "rows": [
+        {
+          "bankName": "Omdurman Bank",
+          "branch": "Qiyada Branch",
+          "account": "518770",
+          "iban": "SD123456789000001"
+        },
+        {
+          "bankName": "Khartoum Bank",
+          "branch": "Al-Sajana Branch",
+          "account": "2261058",
+          "iban": "SD1204022610580001"
+        }
+      ]
+    },
+    "balanceTable": {
+      "headers": {
+        "sdn": "SDN",
+        "number": "Number"
+      },
+      "rows": [
+        {
+          "company": "Zain",
+          "number": "0903907711"
+        },
+        {
+          "company": "MTN",
+          "number": "0995302206"
+        },
+        {
+          "company": "Sudani",
+          "number": "0115661711"
+        }
+      ]
+    },
+    "offlineDonation": {
+      "locations": [
+        "3891 Ranchview California 62639",
+        "3891 Ranchview California 62639"
+      ]
+    }
+  },
+  "aboutPage": {
+    "title": "About Us",
+    "heading": "Who We Are",
+    "history": "Started in 2012 by four young people whose first and foremost priority was to help the less fortunate, and they named their charitable activities after their objectives (FihumKhair).<br>Their activities began with small projects such as the Ramadan pouch, the joy of Eid Al-Fitr and Eid Al-Adha, and also included religious, cultural, and social lectures for women and children, as well as Quran memorization workshops.<br><br>These events lead to its official registration as a national organisation in the Humanitarian aid commission in 2013 as a result of these events. Therefore, we believe that human beings are development's primary source of inspiration and goal. Human development obtains its resources by freeing people's potential and investing in their capabilities. No development can achieve its goals unless people themselves are the means and the result.<br><br>The primary pillars of any society are health and education, and FihmumKheer Charity emphasises strategic development and sustainable orientations to eliminate poverty of all types (poverty of health and education) in its five-year strategic plan.<br><br>According to the organization's plans, we must start putting into practice our objectives in order to improve the self-capabilities of people from low-income or impoverished groups, design training projects with developmental elements, and apply those objectives in order to create employment opportunities for women to be more empowered and reach their own potentials in Sudanese society.",
+    "messageHeading": "Our Mession",
+    "messageTiltle": "Our Mession & Goals",
+    "messageDescription": "An organisation that supports and promotes programmes and projects for rural development, health, <br>  education, and other aspects of sustainable development on the basis of gathering data through<br> the Statistical Office about the needs of the organization's philanthropic aim",
+    "goalsList": [
+      "Training the volunteers",
+      "Developing Education.",
+      "Providing health services.",
+      "Enhancing medicines accessibility",
+      "Supporting projects",
+      "Development of society health",
+      "Building productive society"
+    ],
+    "mession": {
+      "title": "Our Mession Is",
+      "description": "To take the lead in sustainable charity work and<br><br> community development in Sudan."
+    },
+    "count": {
+      "needs": "Kids Need Help",
+      "goals": "active Goals",
+      "raised": "Total Donations"
+    }
+  },
+  "contactPage": {
+    "title": "Contact Us",
+    "heading": "Get In Touch",
+    "location": "Khartoum - Sudan",
+    "phone": "+249 99 530 2206",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "namePlaceholder": "Your Name",
+      "emailPlaceholder": "Your Email",
+      "subject": "Subject",
+      "message": "Your Message",
+      "messagePlaceholder": "Type your message here...",
+      "send": "Send Message",
+      "successMessage": "Your message has been sent successfully. We will get back to you soon.",
+      "errorMessage": "There was an error sending your message. Please try again later."
+    }
+  },
+  "volunteerPage": {
+    "title": "Become a Volunteer",
+    "formTitle": "Volunteers Form",
+    "form": {
+      "fullName": "Your Full Name",
+      "fullNamePlaceholder": "Your Name",
+      "phone": "phone Number",
+      "phonePlaceholder": "Phone Number started with + or 00",
+      "email": "Your Email",
+      "emailPlaceholder": "Your Email",
+      "WhatsAppNumber": "WhatsApp Number",
+      "whatsAppPlaceholder": "WhatsApp Number started with + or 00",
+      "age": {
+        "label": "Your Age",
+        "options": [
+          "Less Than 18",
+          "18 to 25",
+          "26 to 30",
+          "31 to 35",
+          "More Than 36"
+        ]
+      },
+      "gender": {
+        "label": "Your Gender",
+        "options": [
+          "Female",
+          "Male"
+        ]
+      },
+      "country": "Your Country",
+      "countryPlaceholder": "Your Country",
+      "city": "Your City",
+      "cityPlaceholder": "Your City",
+      "job": "Your Current Job",
+      "jobPlaceholder": "Your Current Job",
+      "team": {
+        "lable": "In which office would you like to participate?",
+        "tamePlaceholder": "Select your Team",
+        "options": {
+          "media": {
+            "lable": "Media Team",
+            "skills": [
+              "Photography",
+              "Marketing",
+              "Graphic Design",
+              "Speaking"
+            ]
+          },
+          "finance": {
+            "lable": "Finance Team",
+            "skills": [
+              "Collection",
+              "Purchases"
+            ]
+          },
+          "projects": {
+            "lable": "Projects Team",
+            "skills": [
+              "Electronic Publishing",
+              "Content Writing",
+              "Fundraising",
+              "Field Work",
+              "Administrative Tasks",
+              "Report Writing"
+            ]
+          },
+          "HR": {
+            "lable": "Humen Resource Team",
+            "skills": [
+              "Membership",
+              "Training"
+            ]
+          }
+        }
+      },
+      "volunteerType": {
+        "lable": "Select Volunteer Type",
+        "typeList": [
+          "Permanent Voluntee",
+          "Per-Project"
+        ]
+      },
+      "skills": "what skill you are good at?",
+      "moreSkills": "Mention Another Skills you are good at",
+      "moreSkillsPlaceholder": "Developer, Designer, etc...",
+      "domains": {
+        "label": "Working Domain",
+        "optionList": [
+          "Data Collection",
+          "Fundraising",
+          "Event Organization",
+          "Field Servay"
+        ]
+      },
+      "days": {
+        "label": "What days are you available to volunteer?",
+        "daysList": [
+          "Sat",
+          "Sun",
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ]
+      },
+      "workingType": {
+        "label": "What type of work do you prefer?",
+        "options": [
+          "Online",
+          "Onsite",
+          "Both"
+        ]
+      },
+      "hearing": {
+        "label": "How did you hear about Fihum Kheer?",
+        "options": [
+          "Social Media",
+          "Friend or Family",
+          "Event or Workshop",
+          "Other"
+        ]
+      },
+      "suggestions": "Do you have any suggestions for the organization?",
+      "suggestionsPlaceholder": "Write your suggestions here...",
+      "send": "Submit Application",
+      "successMessage": "Your application has been submitted successfully. We will get back to you soon.",
+      "errorMessage": "There was an error submitting your application. Please try again later.",
+      "duplicateMessage": "This email or phone number is already registered."
+    }
+  },
+  "pages": {
+    "home": "Home",
+    "about": "About Us",
+    "projects": "Our Projects",
+    "events": "Our Events",
+    "gallery": "Our Gallery",
+    "contact": "Contact Us",
+    "domains": "Our Domains",
+    "team": "Our Team",
+    "volunteers": "Volunteers",
+    "projectDetails": "Project Details",
+    "donate": "Donate",
+    "domainDetails": "Domain Details"
+  },
+  "singleprojectPage": {
+    "donateNow": "Donate Now",
+    "goal": "Goal :",
+    "raised": "Raised :",
+    "donateFor": "Donate For :"
+  },
+  "domains": {
+    "title": "Domain",
+    "list": [
+      {
+        "id": "balsm",
+        "name": "Balsam",
+        "logo": "assets/images/logo/blsm.png",
+        "image": "assets/images/domain/blsm2.jpg",
+        "description": "It is a project that works to support and promote public health programs and activities in Sudan,  and we work in it on several aspects.",
+        "activites": {
+          "heading": "Domain Activites",
+          "list": [
+            "support health programs and activities in Sudan",
+            "Provide medicines and the needs of patients and emergency patients in hospitals.",
+            "pond quickly toemergency casesi",
+            "Medical Training and Development.",
+            "providing workshops and medical professional courses",
+            "rehabilitating facilities for hospitals such as laboratories, medical devices"
+          ]
+        },
+        "Project": {
+          "heading": "Sub Projects",
+          "list": [
+            {
+              "name": "Namaa Project",
+              "url": ""
+            },
+            {
+              "name": "Etaam Project",
+              "url": ""
+            },
+            {
+              "name": "Drug Bank Project",
+              "url": ""
+            },
+            {
+              "name": "Sudan’s Rapid Response Team",
+              "url": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "emaar",
+        "name": "Emaar",
+        "logo": "assets/images/logo/immar.png",
+        "image": "assets/images/domain/emmar.jpg",
+        "description": "Emaar Project is a project that supports and promotes education programs and activities and develops the educational environment for schools and Quran memorization centers. So that we work through the education axis in one year to develop one center from each category to improve services in a professional, innovative and sustainable manner for these facilities. Thus, we have achieved part of our goals set according to our Strategic Plan.",
+        "activites": {
+          "heading": "Domain Activites",
+          "list": [
+            "Support health programs and activities in Sudan",
+            "Provide medicines and the needs of patients and emergency patients in hospitals..",
+            "pond quickly toemergency cases",
+            "Medical Training and Development.",
+            "providing workshops and medical professional courses",
+            "Rehabilitating facilities for hospitals such as laboratories, medical devices."
+          ]
+        },
+        "Project": {
+          "heading": "Sub Projects",
+          "list": [
+            {
+              "name": "Education Hub Program",
+              "url": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "hyat",
+        "name": "Hayat Initiative",
+        "logo": "assets/images/logo/hayat.png",
+        "image": "assets/images/domain/hayat-edu1.jpg",
+        "description": "It is a semi-annual initiative that includes all health and education axes and depends on inventory and follow-up teams to choose targeted areas. In the new plan, we focus on working outside Khartoum State.",
+        "activites": {
+          "heading": "Domain Activites",
+          "list": [
+            "Competitions, entertainment programs, and social programs open to families.",
+            "Clinic of specialists and generalizers, in addition to health and family awareness and guidance.",
+            "Educational programs ",
+            "Developing the educational environment for schools, cells, and Quran memorization centers.",
+            "Providing one of the alternatives to electricity in alternative energy projects.",
+            "Reducing water problems through well-drilling projects (Watering Projects)."
+          ]
+        },
+        "Project": {
+          "heading": "Sub Projects",
+          "list": [
+            {
+              "name": "Hayat Educational Program",
+              "url": ""
+            },
+            {
+              "name": "Hayat Health Program",
+              "url": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "sesonal",
+        "name": "Seasonal Projects",
+        "logo": "",
+        "image": "asssets/images/domain/sesonal.jpg",
+        "description": "",
+        "activites": {
+          "heading": "Domain Activites",
+          "list": [
+            "provide the needs of fasting families",
+            "Kiswa: Eid clothing.",
+            " Eid al-Adha (AUDHEYA) & zakat distributing it to needy and poor families. "
+          ]
+        },
+        "Project": {
+          "heading": "Sub Projects",
+          "list": [
+            {
+              "name": "Ramadan Bag",
+              "url": ""
+            },
+            {
+              "name": "Kiswa",
+              "url": ""
+            },
+            {
+              "name": "Eid al-Adha (AUDHEYA)",
+              "url": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "hirak",
+        "name": "Hirak Intellectual Forum",
+        "logo": "assets/images/logo/herak.png",
+        "image": "assets/images/cause/hirak.jpg",
+        "description": "It is an intellectual forum that discusses social issues and seeks to find solutions to them by discussing issues with experts and specialists through scientific research and investigation.",
+        "activites": {
+          "heading": "Domain Activites",
+          "list": [
+            "Training week.",
+            "Specialized courses",
+            "Training programs for universities students."
+          ]
+        },
+        "Project": {
+          "heading": "Sub Projects",
+          "list": [
+            {
+              "name": "",
+              "url": ""
+            }
+          ]
+        }
+      },
+      {
+        "id": "saving",
+        "name": "Saving Food Project",
+        "logo": "assets/images/logo/saving.png",
+        "image": "assets/images/cause/savig-food.jpg",
+        "description": "Its awareness campaigns launched by FihmKheer Charity Organization on various occasions, we aim to remind of the importance of spreading the culture of preserving grace in our Sudanese society, overcoming the manifestations of extravagance, throwing away surplus food and redistributing it to the beneficiaries, and delivering the message of the concept of preserving grace that the organization seeks to promote.",
+        "activites": {
+          "heading": "Domain Activites",
+          "list": [
+            "Keeping our environment clean",
+            "Aim to remind of the importance of spreading the culture of preserving grace"
+          ]
+        },
+        "Project": {
+          "heading": "Sub Projects",
+          "list": []
+        }
+      }
+    ]
+  }
+}
